@@ -1,0 +1,36 @@
+:root { --ink:#101a24; --paper:#eef1f4; --accent:#ffb000; }
+* { box-sizing:border-box; margin:0; padding:0 }
+html { scroll-behavior:smooth }
+body { font-family:Archivo,sans-serif; background:var(--paper); color:var(--ink); line-height:1.5 }
+h1,h2,blockquote { font-stretch:75%; line-height:1.05 }
+h1 { font-size:clamp(2.6rem,8vw,6rem); max-width:12ch }
+h2 { font-size:clamp(1.8rem,4vw,3rem) }
+a { color:inherit; text-decoration:none }
+.header { position:fixed; top:0; width:100%; z-index:10; display:flex; justify-content:space-between; align-items:center; padding:1rem 5vw; color:#fff; transition:background .3s }
+.header.solid { background:var(--ink) }
+nav { display:flex; gap:2rem }
+.menu { display:none; background:none; border:0; color:#fff; font:inherit }
+.full,.card { position:relative; overflow:hidden; display:flex; align-items:flex-end; color:#fff; background:var(--ink) }
+.full { min-height:100svh }
+.card { min-height:70vh }
+.bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover }
+.content { position:relative; width:100%; padding:6rem 5vw 3rem; background:linear-gradient(transparent,rgba(0,0,0,.75)) }
+.btn { display:inline-block; margin:1.5rem .75rem 0 0; padding:.8rem 1.5rem; background:var(--accent); color:var(--ink); border:2px solid var(--accent); font:600 1rem Archivo,sans-serif; cursor:pointer }
+.ghost { background:transparent; color:#fff }
+.areas { display:grid; grid-template-columns:1.4fr 1fr; gap:4px }
+.story { display:grid; grid-template-columns:1fr 1fr; gap:4rem; align-items:center; padding:7rem 5vw }
+blockquote { font-size:clamp(2rem,4.5vw,4rem); margin-bottom:1.5rem }
+.story img { width:100%; aspect-ratio:4/5; object-fit:cover }
+.brands { padding:4rem 0; text-align:center }
+.marquee { overflow:hidden; margin-top:2rem }
+.track { display:flex; width:max-content; animation:slide 25s linear infinite }
+.track img { height:48px; width:160px; object-fit:contain; margin-right:4rem }
+@keyframes slide { to { transform:translateX(-50%) } }
+footer { padding:2rem 5vw; background:var(--ink); color:#fff }
+@media (max-width:760px) {
+  .menu { display:block }
+  nav { display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; padding:1rem 5vw; background:var(--ink) }
+  nav.open { display:flex }
+  .areas,.story { grid-template-columns:1fr }
+}
+@media (prefers-reduced-motion:reduce) { .track { animation:none } html { scroll-behavior:auto } }
