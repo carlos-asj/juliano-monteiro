@@ -34,3 +34,12 @@ footer { padding:2rem 5vw; background:var(--ink); color:#fff }
   .areas,.story { grid-template-columns:1fr }
 }
 @media (prefers-reduced-motion:reduce) { .track { animation:none } html { scroll-behavior:auto } }
+
+h1 { max-width: none; text-transform: uppercase; line-height: 0.8; margin-bottom: 2rem; }
+.line { display: block; overflow: hidden; padding: .18em 0 .14em; margin: -.18em 0 -.14em; }
+.line > span { display: block; }
+.mark { position: relative; display: inline-block; }
+.mark i {
+  position: absolute; left: 0; right: 0; bottom: -.05em;
+  height: .08em; background: #c4161c; transform-origin: left;
+}

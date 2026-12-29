@@ -12,7 +12,7 @@ export const Story = () => (
       <blockquote>“Aprendi a fotografar olhando o movimento das ruas.”</blockquote>
       <p>Conte aqui sua trajetória, seu estilo e os clientes que já atendeu.</p>
     </div>
-    <img src="/images/portrait.png" alt="Retrato do fotógrafo" />
+    <img src="/images/portrait.png" alt="Retrato" />
   </section>
 )
 
