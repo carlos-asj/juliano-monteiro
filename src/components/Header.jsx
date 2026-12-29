@@ -11,7 +11,7 @@ export default function Header() {
   }, [])
   return (
     <header className={solid || open ? 'header solid' : 'header'}>
-      <a href="#inicio"><img src="/images/logo.png" alt="Seu Nome" height="36" /></a>
+      <a href="#inicio"><img src="/images/logo.png" alt="Carlos Alberto" height="36" /></a>
       <button className="menu" aria-expanded={open} onClick={() => setOpen(!open)}>Menu</button>
       <nav className={open ? 'open' : ''}>
         {nav.map(([label, href]) => <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>)}

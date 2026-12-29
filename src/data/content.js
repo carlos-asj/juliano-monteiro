@@ -6,4 +6,4 @@ export const areas = [
     images: ['/images/image4.png','/images/image5.png','/images/image6.png'] },
 ]
 export const logos = [1,2,3,4,5,6].map(n => `/images/logo${n}.png`)
-export const contact = { whatsapp: '5500000000000', email: 'contato@seudominio.com' }
+export const contact = { whatsapp: '557981966038', email: 'contatocarlosalbertosilva@gmail.com' }
